@@ -15,7 +15,7 @@ from PIL import Image, ImageDraw
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 A, RAW, OUT = f'{ROOT}/brand-assets', f'{ROOT}/build/raw', f'{ROOT}/sets'
-NAVY, ATA = (22, 27, 46, 255), (26, 46, 77, 255)
+NAVY, ATA = (22, 27, 46, 255), (21, 46, 72, 255)  # ATA navy #152e48
 
 SETS = {
     'ata':         ['ata-monogram', 'ata-logo', 'ata-free-audit'],
@@ -96,7 +96,7 @@ def sqcrop(img, mask, pad):
     big = Image.new('RGBA', (img.width + 4 * half, img.height + 4 * half), (0, 0, 0, 0)); big.paste(img, (2 * half, 2 * half))
     return big.crop((cx + half, cy + half, cx + 3 * half, cy + 3 * half))
 
-SET_COLOR = {'ata': (26, 46, 77), 'promptmates': (20, 20, 20), 'recfest-usa': (126, 69, 216), 'recfest-uk': (47, 51, 64),
+SET_COLOR = {'ata': (21, 46, 72), 'promptmates': (20, 20, 20), 'recfest-usa': (126, 69, 216), 'recfest-uk': (47, 51, 64),
              'recops-con': (22, 27, 46), 'fraud-squad': (22, 27, 46), 'hr': (15, 92, 90), 'sales': (26, 46, 77), 'generic': (26, 46, 77)}
 FINISHES = ['cutout', 'bubble', 'patch', 'holo']
 EXPORT_PX = 1200

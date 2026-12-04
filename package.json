@@ -1,0 +1,9 @@
+{
+  "name": "linkedin-stickers",
+  "private": true,
+  "scripts": {
+    "render": "node scripts/render.js",
+    "build": "node scripts/render.js && python3 scripts/build.py"
+  },
+  "devDependencies": { "playwright": "^1.47.0" }
+}
